@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0048-rotate-image) |
@@ -15,6 +16,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0031-next-permutation) |
 ## Hash Table
@@ -49,6 +51,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0015-3sum) |
 | [0229-majority-element-ii](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
