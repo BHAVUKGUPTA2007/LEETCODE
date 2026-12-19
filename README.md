@@ -19,6 +19,7 @@
 | [0493-reverse-pairs](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
 | ------- |
@@ -107,6 +108,7 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
