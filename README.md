@@ -31,6 +31,7 @@
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1552-magnetic-force-between-two-balls](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1552-magnetic-force-between-two-balls) |
 ## Two Pointers
 |  |
 | ------- |
@@ -80,6 +81,7 @@
 | [0088-merge-sorted-array](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/0645-set-mismatch) |
+| [1552-magnetic-force-between-two-balls](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1552-magnetic-force-between-two-balls) |
 ## Counting
 |  |
 | ------- |
@@ -133,6 +135,7 @@
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1552-magnetic-force-between-two-balls](https://github.com/BHAVUKGUPTA2007/LEETCODE/tree/master/1552-magnetic-force-between-two-balls) |
 ## Divide and Conquer
 |  |
 | ------- |
